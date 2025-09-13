@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO APP</title>
+    <link rel="shortcut icon"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9q-EqqGFYBtis_Pm_4fIbYadPYVgMJMtEfw&s"
+        type="image/x-icon">
+
+    <!-- font-->
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+
+    <!-- bootstrap css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- style.css -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <h1>TODO LIST</h1>
+
+    <div class="container">
+        <input id="newTask" type="text" placeholder="Add Task">
+        <button type="button" onclick="addTask()">Add</button>
+        <button type="button" onclick="deleteAll()">Delete All</button>
+        <p id="error" style="color:#c00;margin:6px 0 0;display:none;font-size:0.95em;"></p>
+    </div>
+
+    <ul id="task"></ul>
+
+
+
+
+
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
